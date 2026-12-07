@@ -1,0 +1,145 @@
+{
+  "n_verses": 161249,
+  "n_meters": 16,
+  "accuracy": 0.6731,
+  "macro_f1": 0.5351,
+  "exact_template_match_rate": 0.1938,
+  "accuracy_when_exact_match": 0.9744,
+  "accuracy_by_diacritization_ratio": {
+    "0.0-0.3": {
+      "n": 90848,
+      "accuracy": 0.4908
+    },
+    "0.3-0.5": {
+      "n": 34498,
+      "accuracy": 0.8629
+    },
+    "0.5-0.6": {
+      "n": 19931,
+      "accuracy": 0.9522
+    },
+    "0.6-1.0": {
+      "n": 15957,
+      "accuracy": 0.9517
+    }
+  },
+  "per_meter": {
+    "tawil": {
+      "n": 38249,
+      "accuracy": 0.7144
+    },
+    "madid": {
+      "n": 687,
+      "accuracy": 0.5328
+    },
+    "basit": {
+      "n": 23939,
+      "accuracy": 0.756
+    },
+    "wafir": {
+      "n": 12866,
+      "accuracy": 0.6652
+    },
+    "kamil": {
+      "n": 35048,
+      "accuracy": 0.7284
+    },
+    "hazaj": {
+      "n": 915,
+      "accuracy": 0.2863
+    },
+    "rajaz": {
+      "n": 12196,
+      "accuracy": 0.5026
+    },
+    "ramal": {
+      "n": 7017,
+      "accuracy": 0.4681
+    },
+    "sari": {
+      "n": 5344,
+      "accuracy": 0.5226
+    },
+    "munsarih": {
+      "n": 2815,
+      "accuracy": 0.471
+    },
+    "khafif": {
+      "n": 13691,
+      "accuracy": 0.728
+    },
+    "mudari": {
+      "n": 19,
+      "accuracy": 0.4211
+    },
+    "muqtadab": {
+      "n": 119,
+      "accuracy": 0.1765
+    },
+    "mujtathth": {
+      "n": 1728,
+      "accuracy": 0.4277
+    },
+    "mutaqarib": {
+      "n": 6322,
+      "accuracy": 0.6137
+    },
+    "mutadarik": {
+      "n": 294,
+      "accuracy": 0.8367
+    }
+  },
+  "top_confusions": [
+    {
+      "gold": "kamil",
+      "pred": "rajaz",
+      "count": 3081
+    },
+    {
+      "gold": "tawil",
+      "pred": "rajaz",
+      "count": 2564
+    },
+    {
+      "gold": "tawil",
+      "pred": "kamil",
+      "count": 2546
+    },
+    {
+      "gold": "tawil",
+      "pred": "khafif",
+      "count": 2539
+    },
+    {
+      "gold": "ramal",
+      "pred": "mutadarik",
+      "count": 2071
+    },
+    {
+      "gold": "kamil",
+      "pred": "khafif",
+      "count": 1820
+    },
+    {
+      "gold": "kamil",
+      "pred": "mutadarik",
+      "count": 1804
+    },
+    {
+      "gold": "khafif",
+      "pred": "mutadarik",
+      "count": 1542
+    },
+    {
+      "gold": "rajaz",
+      "pred": "mutadarik",
+      "count": 1535
+    },
+    {
+      "gold": "rajaz",
+      "pred": "kamil",
+      "count": 1415
+    }
+  ],
+  "throughput_verses_per_sec": 5513
+}

@@ -1,0 +1,27 @@
+{
+  "n_train": 200000,
+  "n_test": 161249,
+  "n_test_diacritized_ratio>=0.5": 35903,
+  "train_seconds": 59.1,
+  "rule_based": {
+    "accuracy": 0.6731,
+    "macro_f1": 0.5351,
+    "diacritized_ratio>=0.5": 0.952,
+    "undiacritized_ratio<0.3": 0.4908
+  },
+  "char_ngram_svm": {
+    "accuracy": 0.5359,
+    "macro_f1": 0.2409,
+    "diacritized_ratio>=0.5": 0.5603,
+    "undiacritized_ratio<0.3": 0.5264
+  },
+  "hybrid_verifier_then_svm": {
+    "accuracy": 0.6182,
+    "macro_f1": 0.4382,
+    "diacritized_ratio>=0.5": 0.7765,
+    "undiacritized_ratio<0.3": 0.535
+  },
+  "hybrid_routed_to_rules_fraction": 0.1938,
+  "rule_based_accuracy_on_exact_matches": 0.9744,
+  "svm_accuracy_on_those_same_verses": 0.5497
+}

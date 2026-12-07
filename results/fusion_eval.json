@@ -1,0 +1,41 @@
+{
+  "n_fusion_train": 100000,
+  "n_test": 161249,
+  "fusion_train_seconds": 29.8,
+  "rule_based": {
+    "accuracy": 0.6731,
+    "macro_f1": 0.5351,
+    "diacritized_ratio>=0.5": 0.952,
+    "undiacritized_ratio<0.3": 0.4908
+  },
+  "char_ngram_svm": {
+    "accuracy": 0.5359,
+    "macro_f1": 0.2409,
+    "diacritized_ratio>=0.5": 0.5603,
+    "undiacritized_ratio<0.3": 0.5264
+  },
+  "fusion_gbdt": {
+    "accuracy": 0.8355,
+    "macro_f1": 0.6207,
+    "diacritized_ratio>=0.5": 0.9542,
+    "undiacritized_ratio<0.3": 0.7601
+  },
+  "per_meter_f1_fusion": {
+    "basit": 0.889,
+    "khafif": 0.811,
+    "rajaz": 0.6627,
+    "ramal": 0.7034,
+    "sari": 0.7007,
+    "tawil": 0.9264,
+    "kamil": 0.8487,
+    "mutadarik": 0.2265,
+    "mutaqarib": 0.7965,
+    "mujtathth": 0.6026,
+    "madid": 0.4828,
+    "mudari": 0.0,
+    "muqtadab": 0.0905,
+    "munsarih": 0.679,
+    "hazaj": 0.6204,
+    "wafir": 0.8912
+  }
+}
